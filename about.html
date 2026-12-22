@@ -88,18 +88,25 @@ a {
     font-weight: bold;
 }
 
-.brand-icon {
-    width: 40px;
-    height: 40px;
-    border: 2px solid var(--gold);
+.brand-logo {
+    width: 62px;
+    height: 62px;
+    background: white;
+    border: 3px solid var(--gold);
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
-    color: var(--gold-light);
-    font-size: 20px;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,.18);
 }
 
+.brand-logo img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
 .brand span {
     color: var(--gold-light);
 }
@@ -147,10 +154,47 @@ a {
 /* HERO */
 
 .page-hero {
-    background: linear-gradient(135deg, #073B32, #10594A);
+    position: relative;
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding: 60px 6%;
     color: white;
-    text-align: center;
-    padding: 65px 20px;
+    background: #052B25;
+    overflow: hidden;
+    border-bottom: 5px solid var(--gold);
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background: #052B25;
+    z-index: 0;
+}
+
+.page-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(3, 39, 31, .96) 0%,
+        rgba(3, 39, 31, .85) 40%,
+        rgba(3, 39, 31, .35) 75%,
+        rgba(3, 39, 31, .15) 100%
+    );
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
 }
 
 .eyebrow {
@@ -161,9 +205,14 @@ a {
 }
 
 .page-hero h1 {
-    color: var(--gold-light);
-    font-size: 36px;
+    color: white;
+    font-size: 45px;
+    line-height: 1.2;
     margin: 10px 0;
+}
+
+.page-hero h1 span {
+    color: var(--gold-light);
 }
 
 .gold-line {
@@ -174,13 +223,16 @@ a {
     border-radius: 5px;
 }
 
-.page-hero p {
-    max-width: 650px;
-    margin: auto;
-    color: #E4EDE8;
-    font-size: 15px;
+.page-hero .gold-line {
+    margin: 20px 0;
 }
 
+.page-hero p {
+    max-width: 600px;
+    margin: 0;
+    color: #E4EDE8;
+    font-size: 16px;
+}
 /* SECTIONS */
 
 .section {
@@ -445,7 +497,57 @@ footer p {
     }
 
 }
+.page-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 380px;
+    padding: 45px 22px;
+    text-align: left;
+}
 
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.page-hero::before {
+    display: block;
+    background: linear-gradient(
+        90deg,
+        rgba(3, 39, 31, .92),
+        rgba(3, 39, 31, .65)
+    );
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    background: transparent;
+}
+
+.page-hero h1 {
+    font-size: 30px;
+}
+
+.page-hero .gold-line {
+    margin: 18px 0;
+}
+
+.page-hero p {
+    font-size: 14px;
+    margin: 0;
+}
+.brand-logo {
+    width: 48px;
+    height: 48px;
+}
 </style>
 
 </head>
@@ -473,7 +575,9 @@ footer p {
 
     <a href="index.html" class="brand">
 
-        <div class="brand-icon">P</div>
+        <div class="brand-logo">
+    <img src="pinnacle.png" alt="Pinnacle Investors Logo">
+</div>
 
         <div>PINNACLE <span>INVESTORS</span></div>
 
@@ -494,7 +598,7 @@ footer p {
         <a href="about.html">◈ About Us</a>
         <a href="offer.html">▣ Services</a>
         <a href="loans.html">💰 Loans & Borrowing</a>
-        <a href="events.html">🔔 Announcements &Events</a>
+        <a href="events.html">🛎️Events & Celebrations</a>
         <a href="leadership.html">♙ Leadership</a>
         <a href="registration.html">✚ Registration</a>
         <a href="legal-status.html">⚖ Legal Status</a>
@@ -505,23 +609,36 @@ footer p {
 </nav>
 
 <!-- HERO -->
-
 <header class="page-hero">
 
-    <div class="eyebrow">OUR IDENTITY • OUR PURPOSE</div>
+    <img
+        src="pinnacle-members.jpg"
+        alt="Pinnacle Investors members together"
+        class="hero-image"
+    >
 
-    <h1>About Pinnacle Investors</h1>
+    <div class="hero-content">
 
-    <div class="gold-line"></div>
+        <div class="eyebrow">
+            OUR IDENTITY • OUR PURPOSE
+        </div>
 
-    <p>
-        A youth-driven Self-Help Group founded on
-        unity, saving, investment and collective growth.
-        Together We Build Hope.
-    </p>
+        <h1>
+            About<br>
+            <span>Pinnacle Investors</span>
+        </h1>
+
+        <div class="gold-line"></div>
+
+        <p>
+            A youth-driven Self-Help Group founded on
+            unity, saving, investment and collective growth.
+            Together We Build Hope.
+        </p>
+
+    </div>
 
 </header>
-
 <!-- WHO WE ARE -->
 
 <section class="section who-section">
@@ -835,7 +952,7 @@ footer p {
             <a href="about.html" class="footer-links">About Us</a>
             <a href="offer.html" class="footer-links">Services</a>
             <a href="loans.html" class="footer-links">Loan Services</a>
-            <a href="events.html" class="footer-links">Announcements&Events</a>
+            <a href="events.html" class="footer-links">Events & Celebrations</a>
              <a href="registration.html" class="footer-links">Registration</a>
 
         </div>
@@ -854,7 +971,7 @@ footer p {
 
     <div class="footer-bottom">
 
-        &copy; 2026 Pinnacle Investors.
+        &copy; 2027 Pinnacle Investors.
         All Rights Reserved.
 
         <br>

@@ -122,18 +122,25 @@ a {
     letter-spacing: 1px;
 }
 
-.brand-icon {
-    width: 40px;
-    height: 40px;
-    border: 2px solid var(--gold);
+.brand-logo {
+    width: 62px;
+    height: 62px;
+    background: white;
+    border: 3px solid var(--gold);
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
-    color: var(--gold-light);
-    font-size: 20px;
+    overflow: hidden;
+    flex-shrink: 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,.18);
 }
 
+.brand-logo img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
 .brand span {
     color: var(--gold-light);
 }
@@ -184,99 +191,96 @@ a {
 ========================= */
 
 .hero {
-    background: linear-gradient(
-        135deg,
-        #073B32,
-        #10594A
-    );
-    color: white;
-    text-align: center;
-    padding: 65px 20px 75px;
     position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding: 65px 6%;
+    color: white;
+    background: var(--green);
     overflow: hidden;
+    border-bottom: 5px solid var(--gold);
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    z-index: 0;
 }
 
 .hero::before {
     content: "";
     position: absolute;
-    width: 280px;
-    height: 280px;
-    border: 1px solid rgba(198,161,91,.25);
-    border-radius: 50%;
-    top: -130px;
-    left: -100px;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(3, 39, 31, .96) 0%,
+        rgba(3, 39, 31, .85) 38%,
+        rgba(3, 39, 31, .35) 70%,
+        rgba(3, 39, 31, .12) 100%
+    );
+    z-index: 1;
 }
 
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 250px;
-    height: 250px;
-    border: 1px solid rgba(198,161,91,.25);
-    border-radius: 50%;
-    bottom: -140px;
-    right: -80px;
-}
-
-.logo-circle {
-    width: 155px;
-    height: 155px;
-    background: white;
-    border: 5px solid var(--gold);
-    border-radius: 50%;
-    margin: auto auto 22px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    box-shadow: 0 8px 25px rgba(0,0,0,.25);
-}
-
-.logo-circle img {
-    width: 85%;
-    height: 85%;
-    object-fit: contain;
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
 }
 
 .hero h1 {
+    color: white;
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.12;
+    margin-bottom: 12px;
+}
+
+.hero h1 span {
     color: var(--gold-light);
-    font-size: 36px;
-    margin-bottom: 5px;
 }
 
 .hero-line {
-    width: 65px;
-    height: 4px;
+    width: 100px;
+    height: 5px;
     background: var(--gold);
-    margin: 17px auto;
+    margin: 22px 0;
     border-radius: 5px;
 }
 
 .hero p {
-    font-size: 18px;
-    letter-spacing: 1px;
+    font-size: 19px;
+    letter-spacing: .3px;
     font-style: italic;
+    color: white;
 }
 
 .hero-description {
-    max-width: 650px;
-    margin: 18px auto 25px;
-    font-size: 14px;
-    color: #E8EFEA;
+    max-width: 560px;
+    margin: 18px 0 28px;
+    font-size: 16px;
+    color: #F0F3EF;
 }
 
 .hero-button {
     display: inline-block;
     background: var(--gold);
     color: var(--green);
-    padding: 12px 24px;
-    border-radius: 5px;
+    padding: 14px 28px;
+    border-radius: 7px;
     font-weight: bold;
-    font-size: 14px;
+    font-size: 15px;
+    transition: .3s;
 }
 
 .hero-button:hover {
     background: white;
+    transform: translateY(-2px);
 }
 
 /* =========================
@@ -671,7 +675,64 @@ footer p {
     }
 
 }
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    
+    
+    .hero {
+        display: flex;
+        flex-direction: column;
+        min-height: unset;
+        padding: 0;
+        text-align: center;
+    }
 
+    .hero-image {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none;
+    aspect-ratio: 2 / 1;
+    object-fit: contain !important;
+    object-position: center center;
+    flex-shrink: 0;
+}
+
+    .hero::before {
+        display: none;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        padding: 32px 20px 40px;
+        background: linear-gradient(
+            135deg,
+            #073B32,
+            #10594A
+        );
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-line {
+        margin: 18px auto;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        margin: 16px auto 24px;
+    }
+
+}
 </style>
 
 </head>
@@ -704,7 +765,9 @@ footer p {
 
     <a href="index.html" class="brand">
 
-        <div class="brand-icon">P</div>
+        <div class="brand-logo">
+    <img src="pinnacle.png" alt="Pinnacle Investors Logo">
+</div>
 
         <div>
             PINNACLE <span>INVESTORS</span>
@@ -733,11 +796,11 @@ footer p {
 
     <a href="loans.html">💰 Loans & Borrowing</a>
 
-    <a href="events.html">🔔 Announcements & Events</a>
+    <a href="events.html">🛎️Events & Celebrations</a>
 
     <a href="leadership.html">♙ Leadership</a>
 
-    <a href="registration.html">✚ Registration</a>
+    <a href="registration.html"> Registration</a>
 
     <a href="legal-status.html">⚖ Legal Status</a>
 
@@ -753,35 +816,39 @@ footer p {
      HERO SECTION
 ========================= -->
 
+
 <header class="hero">
 
-    <div class="logo-circle">
+    <img
+        src="pinnacle-members.jpg"
+        alt="Pinnacle Investors members together"
+        class="hero-image"
+    >
 
-        <img src="pinnacle.png"
-        alt="Pinnacle Investors Logo"
-        onerror="this.style.display='none'">
+    <div class="hero-content">
+
+        <h1>
+            Together<br>
+            <span>We Build Hope</span>
+        </h1>
+
+        <div class="hero-line"></div>
+
+        <p>
+            Building a stronger future together.
+        </p>
+
+        <div class="hero-description">
+            Empowering members through unity,
+            responsible investment, financial growth
+            and sustainable development.
+        </div>
+
+        <a href="about.html" class="hero-button">
+            Discover Pinnacle →
+        </a>
 
     </div>
-
-    <h1>Pinnacle Investors</h1>
-
-    <div class="hero-line"></div>
-
-    <p>Together We Build Hope</p>
-
-    <div class="hero-description">
-
-        Empowering members through unity,
-        responsible investment, financial growth
-        and sustainable development.
-
-    </div>
-
-    <a href="about.html" class="hero-button">
-
-        Discover Pinnacle →
-
-    </a>
 
 </header>
 
@@ -927,27 +994,25 @@ footer p {
 
             </div>
 
-            <div class="service-card">
+           <div class="service-card">
 
-                <div class="icon">📢</div>
+    <div class="icon">📢</div>
 
-                <h3>Member Announcements</h3>
+    <h3>Member Announcements</h3>
 
-                <p>
+    <p>
+        Stay informed through official announcements,
+        important notices and organizational updates
+        shared securely with members.
+    </p>
 
-                    Stay informed about important
-                    organizational updates and notices.
+    <a href="https://pinnacle-investors-member-portal.pages.dev/"
+       class="service-link">
 
-                </p>
+        Access Members' Portal →
+    </a>
 
-                <a href="events.html" class="service-link">
-
-                    View Announcements →
-
-                </a>
-
-            </div>
-
+</div>
             <div class="service-card">
 
                 <div class="icon">🤝</div>
@@ -1014,44 +1079,34 @@ footer p {
     <div class="container">
 
         <h2 class="section-title">
-
-            Latest Announcements
-
+            Member Announcements
         </h2>
 
         <div class="gold-line"></div>
 
         <p class="section-intro">
-
-            Stay connected with the latest
-            communications from Pinnacle Investors.
-
+            Stay connected with important communications
+            and official updates from Pinnacle Investors.
         </p>
 
         <div class="announcement-card">
 
             <span class="announcement-label">
-
                 MEMBER INFORMATION
-
             </span>
 
             <h3>Stay Updated with Pinnacle Investors</h3>
 
             <p>
-
-                Important meetings, upcoming events,
-                notices and organizational updates
-                will be shared through our announcements
-                platform.
-
+                Official announcements, important notices,
+                meeting communications and internal updates
+                are shared through our secure Members' Portal.
             </p>
 
-            <a href="events.html"
-            class="announcement-link">
+            <a href="https://pinnacle-investors-member-portal.pages.dev/"
+               class="announcement-link">
 
-                View All Announcements →
-
+                Access Members' Portal →
             </a>
 
         </div>
@@ -1059,8 +1114,6 @@ footer p {
     </div>
 
 </section>
-
-
 <!-- =========================
      WHY CHOOSE US
 ========================= -->
@@ -1207,15 +1260,18 @@ footer p {
             <a href="about.html" class="footer-links">About Us</a>
             <a href="offer.html" class="footer-links">Our Services</a>
             <a href="loans.html" class="footer-links">Loans & Borrowing</a>
-            <a href="events.html" class="footer-links">Events & Announcements</a>
+            <a href="events.html" class="footer-links">Events & Celebrations</a>
             <a href="leadership.html" class="footer-links">Leadership</a>
+            <a href="https://pinnacle-investors-member-portal.pages.dev/">
+    Members' Portal
+</a>
         </div>
 
         
 
     <div class="footer-bottom">
         <p>
-            &copy; 2026 Pinnacle Investors Self-Help Group.
+            &copy; 2027 Pinnacle Investors Self-Help Group.
             All Rights Reserved.
         </p>
         <p>Together We Build Hope.</p>

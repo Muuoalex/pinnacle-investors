@@ -452,6 +452,42 @@
         font-size: 22px;
       }
     }
+    /* EVENTS HERO RESPONSIVE DESIGN */
+
+.events-hero {
+    min-height: 420px;
+}
+
+.events-hero .hero-image {
+    object-position: center center;
+}
+
+.events-hero .hero-content {
+    max-width: 650px;
+}
+
+@media (max-width: 600px) {
+
+    .events-hero {
+        min-height: 360px;
+        padding: 45px 6%;
+        align-items: center;
+    }
+
+    .events-hero .hero-content h1 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .events-hero .hero-content p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .events-hero .hero-image {
+        object-position: center center;
+    }
+}
   </style>
 </head>
 
@@ -477,35 +513,35 @@
     </nav>
   </header>
 
-  
-<section class="hero">
+<!-- EVENTS PAGE HERO -->
 
-  <img
-    src="pinnacle-event.jpg"
-    alt="Pinnacle Investors members celebrating together"
-    class="hero-image"
-  >
+<section class="hero events-hero">
 
-  <div class="hero-content">
+    <img
+        src="/pinnacle-event.jpg"
+        alt="Pinnacle Investors members celebrating together"
+        class="hero-image"
+    >
 
-    <h1>
-      Our Events,<br>
-      <span>Our Milestones,</span><br>
-      Our Togetherness.
-    </h1>
+    <div class="hero-content">
 
-    <div class="gold-line" style="margin:20px 0;"></div>
+        <h1>
+            Our Events,<br>
+            <span>Our Milestones,</span><br>
+            Our Togetherness.
+        </h1>
 
-    <p>
-      Celebrating our journey, strengthening our unity
-      and creating lasting memories as we build a
-      stronger future together.
-    </p>
+        <div class="gold-line" style="margin:20px 0;"></div>
 
-  </div>
+        <p>
+            Celebrating our journey, strengthening our unity
+            and creating lasting memories as we build a
+            stronger future together.
+        </p>
+
+    </div>
 
 </section>
-
 
   <main>
 

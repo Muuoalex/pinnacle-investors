@@ -168,6 +168,12 @@ a {
     overflow: hidden;
     box-shadow: 0 8px 25px rgba(0,0,0,.2);
 }
+.nav-links a.portal-link,
+.nav-links a.portal-link:link,
+.nav-links a.portal-link:visited {
+    color: white !important;
+    text-decoration: none;
+}
 
 .nav-links.show {
     display: flex;
@@ -733,6 +739,22 @@ footer p {
     }
 
 }
+/* HOMEPAGE COVER */
+
+.homepage-cover {
+    width: 100%;
+    overflow: hidden;
+    background: #073B32;
+    border-bottom: 5px solid #C6A15B;
+}
+
+.homepage-cover-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
 </style>
 
 </head>
@@ -813,45 +835,18 @@ footer p {
 </nav>
 
 <!-- =========================
-     HERO SECTION
+     HOMEPAGE COVER
 ========================= -->
 
-
-<header class="hero">
+<section class="homepage-cover">
 
     <img
-        src="pinnacle-members.jpg"
-        alt="Pinnacle Investors members together"
-        class="hero-image"
+        src="/images /homepage-cover.png"
+        alt="Pinnacle Investors members united under Together We Build Hope"
+        class="homepage-cover-image"
     >
 
-    <div class="hero-content">
-
-        <h1>
-            Together<br>
-            <span>We Build Hope</span>
-        </h1>
-
-        <div class="hero-line"></div>
-
-        <p>
-            Building a stronger future together.
-        </p>
-
-        <div class="hero-description">
-            Empowering members through unity,
-            responsible investment, financial growth
-            and sustainable development.
-        </div>
-
-        <a href="about.html" class="hero-button">
-            Discover Pinnacle →
-        </a>
-
-    </div>
-
-</header>
-
+</section>
 
 <!-- =========================
      ABOUT / WELCOME
@@ -1262,7 +1257,10 @@ footer p {
             <a href="loans.html" class="footer-links">Loans & Borrowing</a>
             <a href="events.html" class="footer-links">Events & Celebrations</a>
             <a href="leadership.html" class="footer-links">Leadership</a>
-            <a href="https://pinnacle-investors-member-portal.pages.dev/">
+<a
+    href="https://pinnacle-investors-member-portal.pages.dev/"
+    class="portal-link"
+>
     Members' Portal
 </a>
         </div>

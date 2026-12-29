@@ -64,6 +64,53 @@
         .intro h2 {
             color: #073B32;
         }
+        
+/* LEADERSHIP COVER */
+
+.leadership-cover {
+    min-height: 320px;
+    background:
+        linear-gradient(
+            rgba(7, 59, 50, 0.78),
+            rgba(7, 59, 50, 0.78)
+        ),
+      url("/images /leadership-cover.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 50px 20px;
+    border-bottom: 5px solid #C6A15B;
+}
+
+.leadership-cover h1 {
+    color: #F8F6EF;
+    font-size: 36px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.leadership-cover p {
+    color: #E5C47E;
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .leadership-cover {
+        min-height: 240px;
+    }
+
+    .leadership-cover h1 {
+        font-size: 26px;
+    }
+}
+
 
         .leader {
             background: white;
@@ -91,14 +138,19 @@
             margin: 15px 0 20px;
         }
 
-        .photos img {
-            width: 200px;
-            height: 230px;
-            max-width: 100%;
-            object-fit: cover;
-            border-radius: 10px;
-            border: 3px solid #C6A15B;
-        }
+       
+.photos img {
+    width: 190px;
+    height: 190px;
+    max-width: 100%;
+object-fit: cover;
+object-position: center;
+background: #F8F6EF;
+    border-radius: 50%;
+    border: 4px solid #C6A15B;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
 
         .quote {
             color: #455A64;
@@ -106,6 +158,65 @@
             font-style: italic;
             margin-bottom: 0;
         }
+        
+/* FOUNDING CHAIRMAN RECOGNITION */
+
+.founder-section {
+    background: #073B32;
+    color: #F8F6EF;
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+    border: 2px solid #C6A15B;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.founder-section h2 {
+    color: #C6A15B;
+    margin-top: 0;
+}
+
+.founder-section .position {
+    color: #E5C47E;
+}
+
+.founder-section p {
+    line-height: 1.8;
+}
+
+.founder-section .founder-quote {
+    border-left: 3px solid #C6A15B;
+    padding-left: 15px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.founder-section .photos img {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 4px solid #C6A15B;
+}
+
+.founder-tag {
+    display: inline-block;
+    background: #C6A15B;
+    color: #073B32;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    .founder-section {
+        padding: 19px;
+    }
+}
+
 
         footer {
             background: #073B32;
@@ -161,9 +272,9 @@
             }
 
             .photos img {
-                width: 180px;
-                height: 210px;
-            }
+    width: 165px;
+    height: 165px;
+}
 
             .footer-grid {
                 grid-template-columns: 1fr;
@@ -177,25 +288,91 @@
 
     <a class="home-link" href="index.html">🏠 Home</a>
 
-    <header>
-        <h1>👥 Leadership Structure</h1>
+    
+<header class="leadership-cover">
+    <div>
+        <h1>LEADERSHIP & GOVERNANCE</h1>
         <p>Pinnacle Investors Self-Help Group</p>
-        <p>Together We Build Hope</p>
-    </header>
+        <p>Guided by Vision. United in Leadership. Driven by Progress.</p>
+    </div>
+</header>
+
 
     <main class="container">
 
-        <section class="intro">
-            <h2>2025–2026 Leadership Team</h2>
+       
+        
+        <!-- FOUNDER & FIRST CHAIRMAN -->
+
+        <section class="founder-section">
+
+            <span class="founder-tag">FOUNDING LEADERSHIP</span>
+
+            <h2>🏅 Honouring Our Founder & First Chairman</h2>
+
+            <h3>Eng. Ojwang' Silas</h3>
+
+            <p class="position">
+                Co-Founder | Founder & First Chairman | Vision Custodian
+            </p>
+
+            <div class="photos">
+                <img src="leaders/ojwang-silas.jpg"
+                     alt="Portrait of Eng. Ojwang' Silas, Founder and First Chairman">
+            </div>
+
+            <p>
+                Ojwang' Silas is an engineer by profession and a
+                co-founding member of Pinnacle Investors Group.
+                He served as the organisation's Founder (Vision
+                Custodian) and First Chairman for two consecutive
+                terms, from 17 May 2024 to January 2026.
+            </p>
+
+            <p>
+                Driven by a vision of collective empowerment,
+                financial discipline and sustainable investment,
+                he played an instrumental role in establishing
+                Pinnacle Investors and bringing members together
+                around a shared vision of financial growth and
+                investment.
+            </p>
+
+            <p>
+                His contributions included spearheading the
+                development of the organisation's Constitution,
+                laying the foundation for its governance structure,
+                and guiding its early organisational growth and
+                development. He also facilitated the group's
+                registration and official recognition as a
+                Self-Help Group by the Government of Kenya under
+                the relevant social development framework.
+            </p>
+
+            <p>
+                As a founding leader, his vision, commitment and
+                leadership helped establish the foundation upon
+                which Pinnacle Investors continues to grow.
+            </p>
+
+            <div class="founder-quote">
+                "I remain proud of the journey Pinnacle Investors
+                has undertaken and the foundation upon which its
+                future continues to be built."
+            </div>
+
+        </section>
+
+ <section class="intro">
+            <h2>2026–2027 Leadership Team</h2>
 
             <p>
                 Meet the dedicated leaders who served Pinnacle Investors
-                during the 2025–2026 leadership period. Their commitment
+                during the 2026–2027 leadership period. Their commitment
                 to teamwork, accountability and responsible leadership
                 continues to contribute to the group's growth and progress.
             </p>
         </section>
-
         <!-- Chairman -->
 
         <section class="leader">

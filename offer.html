@@ -299,6 +299,65 @@
         font-size: 27px;
       }
     }
+    /* SERVICES PAGE COVER */
+
+.services-cover {
+    position: relative;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    padding: 50px 6%;
+    overflow: hidden;
+    background: var(--green);
+}
+
+.services-cover-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.services-cover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7, 59, 50, .92),
+        rgba(7, 59, 50, .35)
+    );
+    z-index: 1;
+}
+
+.services-cover-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    color: white;
+}
+
+.services-cover-content h1 {
+    font-size: 42px;
+    color: white;
+}
+
+.services-cover-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .services-cover {
+        min-height: 300px;
+    }
+
+    .services-cover-content h1 {
+        font-size: 30px;
+    }
+}
   </style>
 </head>
 
@@ -325,16 +384,28 @@
     </nav>
   </header>
 
-  <section class="hero">
-    <h1>Our Services</h1>
-    <div class="gold-line"></div>
-    <p>
-      Creating opportunities, encouraging financial
-      discipline and building a stronger future through
-      unity, savings and collective growth.
-    </p>
-  </section>
+<!-- SERVICES PAGE COVER -->
 
+<section class="services-cover">
+
+    <img
+        src="/services-cover.png"
+        alt="Pinnacle Investors savings and investment services"
+        class="services-cover-image"
+    >
+
+    <div class="services-cover-content">
+        <h1>Our Services</h1>
+        <div class="gold-line"></div>
+
+        <p>
+            Creating opportunities, encouraging financial
+            discipline and building a stronger future through
+            unity, savings and collective growth.
+        </p>
+    </div>
+
+</section>
   <main>
 
     <section class="container">
